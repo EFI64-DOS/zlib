@@ -1,0 +1,4 @@
+*.patch -text
+*.asm text eol=lf
+*.S text eol=lf
+*.cmake text eol=lf
