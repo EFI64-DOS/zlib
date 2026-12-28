@@ -1,6 +1,6 @@
 # EFI64-DOS Compression support
 
-Builds the in-memory zlib routines used by the kernel and Avian. The target excludes gzip file I/O. The host type generator uses the host zlib separately.
+Builds the in-memory zlib routines used by JamVM to read compressed Java classes. The target excludes gzip file I/O.
 
 ## Workspace build
 
