@@ -16,7 +16,7 @@ CMake fetches the revision pinned in [CMakeLists.txt](CMakeLists.txt) into the i
 
 ## License
 
-Original EFI64-DOS contributions use [GPL-2.0-only](LICENSE).
+Original EFI64-DOS contributions use [GPL-2.0-only OR GPL-3.0-or-later](LICENSE).
 
 [madler/zlib at 99623ef](https://github.com/madler/zlib/tree/99623ef7097352da7993ba614161fd6a311e046e) · [zlib license](licenses/zlib.txt)
 
