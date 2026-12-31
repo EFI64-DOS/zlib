@@ -1,0 +1,1 @@
+comment "Kernel compression is built in. Userland follows the core linkage choice."
